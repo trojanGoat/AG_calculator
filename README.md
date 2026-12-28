@@ -61,6 +61,10 @@ This project is a showcase of **local LLM orchestration**. The entire codebase, 
 
 ---
 
+## Support
+
+This project is free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/jrazon). Thank you!
+
 ## 📄 License
 
 Distributed under the MIT License.
